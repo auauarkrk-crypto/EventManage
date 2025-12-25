@@ -1,0 +1,22 @@
+name: EventManager
+version: '1.0'
+main: com.penguinas.com.eventmanager.EventManager
+api-version: '1.18'
+depend: [Vault]
+softdepend: [WorldEdit, WorldGuard, DecentHolograms]
+commands:
+  event:
+    usage: /event
+  eve:
+    description: Команда управления ивентами
+    usage: /eve <create|edit|spawn|reload> [name]
+permissions:
+  eventmanager.create:
+    description: Разрешение на создание ивента
+    default: op
+  eventmanager.edit:
+    description: Разрешение на редактирование ивента
+    default: op
+  eventmanager.respawn:
+    description: Разрешение на ручной рестарт ивента
+    default: op

@@ -1,0 +1,148 @@
+license-key: "key"
+
+auto-event:
+  enabled: true
+  interval-minutes: 45
+  preannounce-minutes: 1
+  next-event-format: "§6[§e★ ИВЕНТ §6] §fИвент §b%name% §fстартует через §c%minutes% МИНУТУ§f!\n§7Готовьтесь к поиску — лут уже ждёт вас!\n§8» Подробнее: §e/event"
+
+default-event:
+  duration-seconds: 300
+  open-delay-seconds: 30
+  reward-amount: 100
+
+  schematic-enabled: false
+  schematic-undo-radius: 30
+
+  drop-on-open: false
+  drop-radius: 15
+
+  allow-fly-inzone: false
+
+  chest-material: "CHEST"
+  chest-count: 1
+  chest-offsets: []
+
+  inventory-slots: 45
+
+  bossbar:
+    bossbar-enabled: true
+    bossbar-visible-to-all: true
+
+    bossbar-open-format: "&b%name% &7| &fОткрытие через &6&n%seconds%&f &7| &fКоординаты &c&nX:%x% Y:%y% Z:%z%"
+    bossbar-color: ORANGE
+    bossbar-style: SEGMENTED_12
+
+    bossbar-remove-format: "&b%name% &7| &fЗакрытие через &c&n%seconds_remove%&f &7| &fКоординаты &6&nX:%x% Y:%y% Z:%z%"
+    bossbar-color-remove: GREEN
+    bossbar-style-remove: SEGMENTED_12
+
+  hologram-offset:
+    x: 0.5
+    y: 1.75
+    z: 0.5
+
+  hologram:
+    holograms-enabled: true
+    start:
+      - "%name%"
+      - "&fИвент сейчас &cзакрыт!"
+      - "&fОткроется через &b%seconds% сек."
+    remove:
+      - "%name%"
+      - "&fИвент сейчас &aОТКРЫТ!"
+      - "&fИвент заканчивается через &b%seconds_remove% сек."
+
+  worlds:
+    - "world"
+
+  spawn-radius:
+    min-x: -2000
+    max-x: 2000
+    min-z: -2000
+    max-z: 2000
+
+  height:
+    min-y: 40
+    max-y: 120
+
+  allowed-biomes: []
+
+  setting:
+    white-list-blocks: []
+    white-list-biomes: []
+    offsets:
+      x: 0
+      y: 3
+      z: 0
+    center:
+      x: 0.0
+      z: 0.0
+    radius: 7500
+    max-y: 120
+    min-y: 30
+    region-radius:
+      x: 35
+      y: 255
+      z: 35
+    check-region: true
+    flags:
+      - chorus-fruit-teleport allow
+      - creeper-explosion deny
+      - pistons deny
+      - wither-damage deny
+      - mob-damage allow
+      - tnt deny
+      - snowman-trails allow
+      - exp-drops allow
+      - potion-splash allow
+      - damage-animals allow
+      - ghast-fireball deny
+      - pvp allow
+      - mob-spawning allow
+
+spawn:
+  surface-only: true
+  max-tries: 20
+
+hologram:
+  holograms-enabled: true
+  hologram-offset:
+    x: 0.5
+    y: 1.75
+    z: 0.5
+  start:
+    - "%name%"
+    - "&fИвент сейчас &cзакрыт!"
+    - "&fОткроется через &b%seconds% сек."
+  remove:
+    - "%name%"
+    - "&fИвент сейчас &aОТКРЫТ!"
+    - "&fИвент заканчивается через &b%seconds_remove% сек."
+
+messages:
+  cannot-open: "&cСундук ещё не открыт! Ожидайте %seconds% сек."
+  cannot-open-sound: "ENTITY_VILLAGER_NO"
+
+  preannounce:
+    - "§6[§e★ ИВЕНТ §6] §fИвент §b%name% §fстартует через §c%minutes% МИНУТУ§f!"
+  start:
+    - "§6[§e★ ИВЕНТ §6] §fИвент §b%name% §fначался!"
+    - "§aЛут находится по координатам: §eX: %x% §7| §eY: %y% §7| §eZ: %z%"
+    - "§7Мир: §b%world%"
+    - "§7Ивент длится: §b%duration_minutes% минут§7. Лутайте все!"
+  open:
+    - "§6[§e★ ИВЕНТ §6] §fИвент §b%name% §aоткрыт!"
+    - "§fЛут находится по координатам: §bX: %x% §7| §eY: %y% §7| §eZ: %z%"
+    - "§fМир: §b%world%"
+    - "§fИвент закончится через: §c%seconds_remove% сек.§f. Лутайте все!"
+  finish:
+    - "§6[§e★ ИВЕНТ §6] §fИвент §b%name% §fзавершён!"
+
+economy:
+  use-vault: true
+  use-essentials-eco: false
+
+default-actions:
+  execute-as-console: true
+  allow-player-commands: false
